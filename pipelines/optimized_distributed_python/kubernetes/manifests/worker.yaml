@@ -1,0 +1,39 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: analysis-worker
+  labels:
+    app: analysis-worker
+spec:
+  # Static replica count — use keda-scaledobject.yaml for queue-driven autoscaling.
+  replicas: 3
+  selector:
+    matchLabels:
+      app: analysis-worker
+  template:
+    metadata:
+      labels:
+        app: analysis-worker
+    spec:
+      containers:
+      - name: cancer-analysis
+        image: "jordigarciaventura/cancer-analysis:latest"
+        env:
+        - name: MONGO_URI
+          value: "mongodb://admin:admin@mongodb-statefulset-0.mongodb-service:27017/"
+        - name: AMQP_URI
+          value: "amqp://rabbitmq-statefulset-0.rabbitmq-service:5672/"
+        - name: FIRST_YEAR
+          value: "2007"
+        - name: LAST_YEAR
+          value: "2020"
+        resources:
+          requests:
+            memory: "1Gi"
+            cpu: "1000m"
+          limits:
+            memory: "2Gi"
+            cpu: "2000m"
+      imagePullSecrets:
+      - name: regcred
+      restartPolicy: Always

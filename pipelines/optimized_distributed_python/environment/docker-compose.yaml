@@ -1,0 +1,34 @@
+services:
+    mongodb:
+        image: mongo:7.0.8-jammy
+        restart: always
+        networks:
+            - publication
+        ports:
+            - 27018:27017
+        environment:
+            MONGO_INITDB_ROOT_USERNAME: admin
+            MONGO_INITDB_ROOT_PASSWORD: admin
+        volumes:
+            - mongo_data:/data/db
+    rabbitmq:
+        hostname: rabbit
+        image: rabbitmq:3.13.1-management-alpine
+        restart: always
+        networks:
+            - publication
+        ports:
+            - 5673:5672
+            - 15673:15672
+        environment:
+            RABBITMQ_DEFAULT_USER: admin
+            RABBITMQ_DEFAULT_PASS: admin
+        volumes:
+            - rabbitmq_data:/var/lib/rabbitmq
+networks:
+    publication:
+        name: cancer-medicine-publication
+        external: true
+volumes:
+    mongo_data:
+    rabbitmq_data:

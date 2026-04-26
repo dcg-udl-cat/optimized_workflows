@@ -1,0 +1,16 @@
+# Infrastructure requirements
+
+pymongo===4.2.0
+pyodbc===4.0.34
+pandas===1.5.0
+python-dotenv==1.0.1
+scrapy==2.11.0
+rstr==3.2.2
+typer[all]==0.11.0
+
+# Development requirements
+
+pytest===7.1.1
+mypy===0.971
+pylint===2.12.2
+pre-commit===2.18.1

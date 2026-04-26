@@ -1,0 +1,1122 @@
+[
+  {
+    "_id": "SAMPLE0000000001",
+    "gender": "female",
+    "age": 67,
+    "bmi": 27.4,
+    "province": 25,
+    "diagnostics": ["F10", "I10"],
+    "expositions": [
+      {"year": 2012, "atc": "A01AB09", "dosis": 45.0},
+      {"year": 2013, "atc": "A01AB09", "dosis": 50.0},
+      {"year": 2014, "atc": "A01AB09", "dosis": 48.0},
+      {"year": 2015, "atc": "A01AB09", "dosis": 55.0},
+      {"year": 2016, "atc": "A01AB09", "dosis": 60.0}
+    ],
+    "cancers": [
+      {"loc3": "C18", "ltum3": "C180", "data_inc_pobl": {"$date": "2017-01-01T00:00:00Z"}}
+    ]
+  },
+  {
+    "_id": "SAMPLE0000000002",
+    "gender": "male",
+    "age": 59,
+    "bmi": 24.1,
+    "province": 25,
+    "diagnostics": ["Z72"],
+    "expositions": [
+      {"year": 2010, "atc": "A01AB09", "dosis": 20.0},
+      {"year": 2011, "atc": "A01AB09", "dosis": 18.0},
+      {"year": 2012, "atc": "A01AB09", "dosis": 25.0}
+    ],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000003",
+    "gender": "female",
+    "age": 73,
+    "bmi": 31.2,
+    "province": 25,
+    "diagnostics": ["E10"],
+    "expositions": [
+      {"year": 2011, "atc": "B01AC06", "dosis": 90.0},
+      {"year": 2012, "atc": "B01AC06", "dosis": 95.0},
+      {"year": 2013, "atc": "B01AC06", "dosis": 100.0},
+      {"year": 2014, "atc": "B01AC06", "dosis": 105.0},
+      {"year": 2015, "atc": "B01AC06", "dosis": 110.0}
+    ],
+    "cancers": [
+      {"loc3": "C19", "ltum3": "C190", "data_inc_pobl": {"$date": "2016-01-01T00:00:00Z"}}
+    ]
+  },
+  {
+    "_id": "SAMPLE0000000004",
+    "gender": "male",
+    "age": 64,
+    "bmi": 29.6,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [
+      {"year": 2011, "atc": "A01AB09", "dosis": 35.0},
+      {"year": 2012, "atc": "A01AB09", "dosis": 37.0},
+      {"year": 2013, "atc": "A01AB09", "dosis": 42.0},
+      {"year": 2014, "atc": "A01AB09", "dosis": 40.0},
+      {"year": 2015, "atc": "A01AB09", "dosis": 39.0},
+      {"year": 2016, "atc": "A01AB09", "dosis": 44.0}
+    ],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000005",
+    "gender": "female",
+    "age": 56,
+    "bmi": 23.8,
+    "province": 25,
+    "diagnostics": ["Z72", "F12"],
+    "expositions": [
+      {"year": 2013, "atc": "A01AB09", "dosis": 15.0},
+      {"year": 2014, "atc": "A01AB09", "dosis": 18.0},
+      {"year": 2015, "atc": "A01AB09", "dosis": 16.0},
+      {"year": 2016, "atc": "C09AA05", "dosis": 25.0}
+    ],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000006",
+    "gender": "male",
+    "age": 82,
+    "bmi": 26.2,
+    "province": 25,
+    "diagnostics": ["E14"],
+    "expositions": [
+      {"year": 2010, "atc": "A01AB09", "dosis": 50.0},
+      {"year": 2011, "atc": "A01AB09", "dosis": 52.0},
+      {"year": 2012, "atc": "A01AB09", "dosis": 54.0},
+      {"year": 2013, "atc": "A01AB09", "dosis": 53.0},
+      {"year": 2014, "atc": "A01AB09", "dosis": 55.0}
+    ],
+    "cancers": [
+      {"loc3": "C18", "ltum3": "C187", "data_inc_pobl": {"$date": "2015-01-01T00:00:00Z"}}
+    ]
+  },
+  {
+    "_id": "SAMPLE0000000007",
+    "gender": "female",
+    "age": 71,
+    "bmi": 30.5,
+    "province": 25,
+    "diagnostics": ["F10", "E10"],
+    "expositions": [
+      {"year": 2009, "atc": "B01AC06", "dosis": 80.0},
+      {"year": 2010, "atc": "B01AC06", "dosis": 82.0},
+      {"year": 2011, "atc": "B01AC06", "dosis": 85.0},
+      {"year": 2012, "atc": "B01AC06", "dosis": 90.0},
+      {"year": 2013, "atc": "B01AC06", "dosis": 95.0}
+    ],
+    "cancers": [
+      {"loc3": "C19", "ltum3": "C199", "data_inc_pobl": {"$date": "2014-01-01T00:00:00Z"}}
+    ]
+  },
+  {
+    "_id": "SAMPLE0000000008",
+    "gender": "male",
+    "age": 61,
+    "bmi": 22.7,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [
+      {"year": 2012, "atc": "A01AB09", "dosis": 31.0},
+      {"year": 2013, "atc": "A01AB09", "dosis": 34.0},
+      {"year": 2014, "atc": "A01AB09", "dosis": 33.0},
+      {"year": 2015, "atc": "A01AB09", "dosis": 36.0},
+      {"year": 2016, "atc": "A01AB09", "dosis": 38.0},
+      {"year": 2017, "atc": "A01AB09", "dosis": 35.0}
+    ],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000009",
+    "gender": "female",
+    "age": 90,
+    "bmi": 28.1,
+    "province": 25,
+    "diagnostics": ["Z72", "I10"],
+    "expositions": [
+      {"year": 2011, "atc": "A01AB09", "dosis": 40.0},
+      {"year": 2012, "atc": "A01AB09", "dosis": 42.0},
+      {"year": 2013, "atc": "A01AB09", "dosis": 45.0},
+      {"year": 2014, "atc": "A01AB09", "dosis": 47.0},
+      {"year": 2015, "atc": "A01AB09", "dosis": 46.0},
+      {"year": 2016, "atc": "A01AB09", "dosis": 44.0}
+    ],
+    "cancers": [
+      {"loc3": "C18", "ltum3": "C189", "data_inc_pobl": {"$date": "2018-01-01T00:00:00Z"}}
+    ]
+  },
+  {
+    "_id": "SAMPLE0000000010",
+    "gender": "male",
+    "age": 68,
+    "bmi": 33.4,
+    "province": 25,
+    "diagnostics": ["E10", "F12"],
+    "expositions": [
+      {"year": 2010, "atc": "C09AA05", "dosis": 18.0},
+      {"year": 2011, "atc": "C09AA05", "dosis": 20.0},
+      {"year": 2012, "atc": "A01AB09", "dosis": 28.0},
+      {"year": 2013, "atc": "A01AB09", "dosis": 29.0},
+      {"year": 2014, "atc": "A01AB09", "dosis": 27.0}
+    ],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000011",
+    "gender": "female",
+    "age": 57,
+    "bmi": 24.3,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [{"year": 2011, "atc": "A01AB09", "dosis": 32.0}, {"year": 2012, "atc": "A01AB09", "dosis": 34.0}, {"year": 2013, "atc": "A01AB09", "dosis": 33.0}, {"year": 2014, "atc": "A01AB09", "dosis": 31.0}, {"year": 2015, "atc": "A01AB09", "dosis": 35.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000012",
+    "gender": "male",
+    "age": 62,
+    "bmi": 28.6,
+    "province": 25,
+    "diagnostics": ["F10", "E14"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 41.0}, {"year": 2011, "atc": "A01AB09", "dosis": 43.0}, {"year": 2012, "atc": "A01AB09", "dosis": 45.0}, {"year": 2013, "atc": "A01AB09", "dosis": 44.0}, {"year": 2014, "atc": "A01AB09", "dosis": 42.0}, {"year": 2015, "atc": "A01AB09", "dosis": 46.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C184", "data_inc_pobl": {"$date": "2016-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000013",
+    "gender": "female",
+    "age": 74,
+    "bmi": 31.1,
+    "province": 25,
+    "diagnostics": ["Z72"],
+    "expositions": [{"year": 2012, "atc": "B01AC06", "dosis": 88.0}, {"year": 2013, "atc": "B01AC06", "dosis": 91.0}, {"year": 2014, "atc": "B01AC06", "dosis": 90.0}, {"year": 2015, "atc": "B01AC06", "dosis": 93.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000014",
+    "gender": "male",
+    "age": 69,
+    "bmi": 27.2,
+    "province": 25,
+    "diagnostics": ["I10", "F12"],
+    "expositions": [{"year": 2011, "atc": "A01AB09", "dosis": 36.0}, {"year": 2012, "atc": "A01AB09", "dosis": 38.0}, {"year": 2013, "atc": "A01AB09", "dosis": 40.0}, {"year": 2014, "atc": "A01AB09", "dosis": 39.0}, {"year": 2015, "atc": "A01AB09", "dosis": 41.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C190", "data_inc_pobl": {"$date": "2017-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000015",
+    "gender": "female",
+    "age": 81,
+    "bmi": 26.8,
+    "province": 25,
+    "diagnostics": ["E10"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 37.0}, {"year": 2011, "atc": "A01AB09", "dosis": 36.0}, {"year": 2012, "atc": "A01AB09", "dosis": 38.0}, {"year": 2013, "atc": "A01AB09", "dosis": 40.0}, {"year": 2014, "atc": "A01AB09", "dosis": 39.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000016",
+    "gender": "male",
+    "age": 55,
+    "bmi": 23.7,
+    "province": 25,
+    "diagnostics": ["Z72", "I10"],
+    "expositions": [{"year": 2014, "atc": "A01AB09", "dosis": 22.0}, {"year": 2015, "atc": "A01AB09", "dosis": 25.0}, {"year": 2016, "atc": "A01AB09", "dosis": 24.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000017",
+    "gender": "female",
+    "age": 63,
+    "bmi": 29.4,
+    "province": 25,
+    "diagnostics": ["F10"],
+    "expositions": [{"year": 2009, "atc": "A01AB09", "dosis": 42.0}, {"year": 2010, "atc": "A01AB09", "dosis": 44.0}, {"year": 2011, "atc": "A01AB09", "dosis": 43.0}, {"year": 2012, "atc": "A01AB09", "dosis": 46.0}, {"year": 2013, "atc": "A01AB09", "dosis": 45.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C182", "data_inc_pobl": {"$date": "2015-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000018",
+    "gender": "male",
+    "age": 77,
+    "bmi": 32.1,
+    "province": 25,
+    "diagnostics": ["E14", "I10"],
+    "expositions": [{"year": 2012, "atc": "C09AA05", "dosis": 19.0}, {"year": 2013, "atc": "C09AA05", "dosis": 21.0}, {"year": 2014, "atc": "C09AA05", "dosis": 20.0}, {"year": 2015, "atc": "A01AB09", "dosis": 30.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000019",
+    "gender": "female",
+    "age": 66,
+    "bmi": 25.8,
+    "province": 25,
+    "diagnostics": ["F12"],
+    "expositions": [{"year": 2011, "atc": "A01AB09", "dosis": 29.0}, {"year": 2012, "atc": "A01AB09", "dosis": 31.0}, {"year": 2013, "atc": "A01AB09", "dosis": 30.0}, {"year": 2014, "atc": "A01AB09", "dosis": 32.0}, {"year": 2015, "atc": "A01AB09", "dosis": 33.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000020",
+    "gender": "male",
+    "age": 88,
+    "bmi": 27.9,
+    "province": 25,
+    "diagnostics": ["Z72", "E10"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 47.0}, {"year": 2011, "atc": "A01AB09", "dosis": 49.0}, {"year": 2012, "atc": "A01AB09", "dosis": 48.0}, {"year": 2013, "atc": "A01AB09", "dosis": 50.0}, {"year": 2014, "atc": "A01AB09", "dosis": 51.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C193", "data_inc_pobl": {"$date": "2016-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000021",
+    "gender": "female",
+    "age": 60,
+    "bmi": 22.9,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [{"year": 2013, "atc": "A01AB09", "dosis": 26.0}, {"year": 2014, "atc": "A01AB09", "dosis": 28.0}, {"year": 2015, "atc": "A01AB09", "dosis": 27.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000022",
+    "gender": "male",
+    "age": 72,
+    "bmi": 30.2,
+    "province": 25,
+    "diagnostics": ["F10", "Z72"],
+    "expositions": [{"year": 2009, "atc": "A01AB09", "dosis": 40.0}, {"year": 2010, "atc": "A01AB09", "dosis": 41.0}, {"year": 2011, "atc": "A01AB09", "dosis": 43.0}, {"year": 2012, "atc": "A01AB09", "dosis": 45.0}, {"year": 2013, "atc": "A01AB09", "dosis": 44.0}, {"year": 2014, "atc": "A01AB09", "dosis": 46.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C181", "data_inc_pobl": {"$date": "2018-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000023",
+    "gender": "female",
+    "age": 65,
+    "bmi": 27.0,
+    "province": 25,
+    "diagnostics": ["E14"],
+    "expositions": [{"year": 2011, "atc": "B01AC06", "dosis": 76.0}, {"year": 2012, "atc": "B01AC06", "dosis": 78.0}, {"year": 2013, "atc": "B01AC06", "dosis": 80.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000024",
+    "gender": "male",
+    "age": 58,
+    "bmi": 24.8,
+    "province": 25,
+    "diagnostics": ["I10", "F12"],
+    "expositions": [{"year": 2012, "atc": "A01AB09", "dosis": 34.0}, {"year": 2013, "atc": "A01AB09", "dosis": 36.0}, {"year": 2014, "atc": "A01AB09", "dosis": 37.0}, {"year": 2015, "atc": "A01AB09", "dosis": 35.0}, {"year": 2016, "atc": "A01AB09", "dosis": 38.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000025",
+    "gender": "female",
+    "age": 79,
+    "bmi": 31.7,
+    "province": 25,
+    "diagnostics": ["E10", "I10"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 43.0}, {"year": 2011, "atc": "A01AB09", "dosis": 45.0}, {"year": 2012, "atc": "A01AB09", "dosis": 46.0}, {"year": 2013, "atc": "A01AB09", "dosis": 44.0}, {"year": 2014, "atc": "A01AB09", "dosis": 47.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C194", "data_inc_pobl": {"$date": "2017-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000026",
+    "gender": "male",
+    "age": 61,
+    "bmi": 26.1,
+    "province": 25,
+    "diagnostics": ["Z72"],
+    "expositions": [{"year": 2013, "atc": "A01AB09", "dosis": 24.0}, {"year": 2014, "atc": "A01AB09", "dosis": 26.0}, {"year": 2015, "atc": "A01AB09", "dosis": 25.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000027",
+    "gender": "female",
+    "age": 84,
+    "bmi": 28.4,
+    "province": 25,
+    "diagnostics": ["F10", "E14"],
+    "expositions": [{"year": 2009, "atc": "A01AB09", "dosis": 39.0}, {"year": 2010, "atc": "A01AB09", "dosis": 41.0}, {"year": 2011, "atc": "A01AB09", "dosis": 42.0}, {"year": 2012, "atc": "A01AB09", "dosis": 40.0}, {"year": 2013, "atc": "A01AB09", "dosis": 43.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C188", "data_inc_pobl": {"$date": "2014-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000028",
+    "gender": "male",
+    "age": 67,
+    "bmi": 32.6,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [{"year": 2011, "atc": "C09AA05", "dosis": 22.0}, {"year": 2012, "atc": "C09AA05", "dosis": 21.0}, {"year": 2013, "atc": "A01AB09", "dosis": 31.0}, {"year": 2014, "atc": "A01AB09", "dosis": 30.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000029",
+    "gender": "female",
+    "age": 70,
+    "bmi": 25.5,
+    "province": 25,
+    "diagnostics": ["F12", "Z72"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 33.0}, {"year": 2011, "atc": "A01AB09", "dosis": 35.0}, {"year": 2012, "atc": "A01AB09", "dosis": 34.0}, {"year": 2013, "atc": "A01AB09", "dosis": 36.0}, {"year": 2014, "atc": "A01AB09", "dosis": 37.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000030",
+    "gender": "male",
+    "age": 76,
+    "bmi": 29.3,
+    "province": 25,
+    "diagnostics": ["E10"],
+    "expositions": [{"year": 2012, "atc": "A01AB09", "dosis": 45.0}, {"year": 2013, "atc": "A01AB09", "dosis": 47.0}, {"year": 2014, "atc": "A01AB09", "dosis": 49.0}, {"year": 2015, "atc": "A01AB09", "dosis": 48.0}, {"year": 2016, "atc": "A01AB09", "dosis": 50.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C195", "data_inc_pobl": {"$date": "2018-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000031",
+    "gender": "female",
+    "age": 56,
+    "bmi": 23.4,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [{"year": 2013, "atc": "A01AB09", "dosis": 21.0}, {"year": 2014, "atc": "A01AB09", "dosis": 23.0}, {"year": 2015, "atc": "A01AB09", "dosis": 22.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000032",
+    "gender": "male",
+    "age": 64,
+    "bmi": 27.8,
+    "province": 25,
+    "diagnostics": ["F10", "I10"],
+    "expositions": [{"year": 2008, "atc": "A01AB09", "dosis": 39.0}, {"year": 2009, "atc": "A01AB09", "dosis": 40.0}, {"year": 2010, "atc": "A01AB09", "dosis": 42.0}, {"year": 2011, "atc": "A01AB09", "dosis": 41.0}, {"year": 2012, "atc": "A01AB09", "dosis": 43.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C186", "data_inc_pobl": {"$date": "2013-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000033",
+    "gender": "female",
+    "age": 73,
+    "bmi": 30.6,
+    "province": 25,
+    "diagnostics": ["E14"],
+    "expositions": [{"year": 2011, "atc": "B01AC06", "dosis": 82.0}, {"year": 2012, "atc": "B01AC06", "dosis": 84.0}, {"year": 2013, "atc": "B01AC06", "dosis": 83.0}, {"year": 2014, "atc": "A01AB09", "dosis": 32.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000034",
+    "gender": "male",
+    "age": 69,
+    "bmi": 24.6,
+    "province": 25,
+    "diagnostics": ["Z72", "F12"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 34.0}, {"year": 2011, "atc": "A01AB09", "dosis": 35.0}, {"year": 2012, "atc": "A01AB09", "dosis": 37.0}, {"year": 2013, "atc": "A01AB09", "dosis": 36.0}, {"year": 2014, "atc": "A01AB09", "dosis": 38.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000035",
+    "gender": "female",
+    "age": 82,
+    "bmi": 28.8,
+    "province": 25,
+    "diagnostics": ["E10", "I10"],
+    "expositions": [{"year": 2011, "atc": "A01AB09", "dosis": 46.0}, {"year": 2012, "atc": "A01AB09", "dosis": 47.0}, {"year": 2013, "atc": "A01AB09", "dosis": 49.0}, {"year": 2014, "atc": "A01AB09", "dosis": 48.0}, {"year": 2015, "atc": "A01AB09", "dosis": 50.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C191", "data_inc_pobl": {"$date": "2016-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000036",
+    "gender": "male",
+    "age": 59,
+    "bmi": 26.0,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [{"year": 2014, "atc": "A01AB09", "dosis": 27.0}, {"year": 2015, "atc": "A01AB09", "dosis": 29.0}, {"year": 2016, "atc": "A01AB09", "dosis": 28.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000037",
+    "gender": "female",
+    "age": 71,
+    "bmi": 31.9,
+    "province": 25,
+    "diagnostics": ["F10", "Z72"],
+    "expositions": [{"year": 2009, "atc": "A01AB09", "dosis": 41.0}, {"year": 2010, "atc": "A01AB09", "dosis": 42.0}, {"year": 2011, "atc": "A01AB09", "dosis": 44.0}, {"year": 2012, "atc": "A01AB09", "dosis": 43.0}, {"year": 2013, "atc": "A01AB09", "dosis": 45.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C185", "data_inc_pobl": {"$date": "2015-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000038",
+    "gender": "male",
+    "age": 75,
+    "bmi": 29.1,
+    "province": 25,
+    "diagnostics": ["E14"],
+    "expositions": [{"year": 2011, "atc": "C09AA05", "dosis": 17.0}, {"year": 2012, "atc": "C09AA05", "dosis": 18.0}, {"year": 2013, "atc": "A01AB09", "dosis": 33.0}, {"year": 2014, "atc": "A01AB09", "dosis": 34.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000039",
+    "gender": "female",
+    "age": 68,
+    "bmi": 25.1,
+    "province": 25,
+    "diagnostics": ["F12"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 31.0}, {"year": 2011, "atc": "A01AB09", "dosis": 32.0}, {"year": 2012, "atc": "A01AB09", "dosis": 34.0}, {"year": 2013, "atc": "A01AB09", "dosis": 33.0}, {"year": 2014, "atc": "A01AB09", "dosis": 35.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000040",
+    "gender": "male",
+    "age": 86,
+    "bmi": 27.3,
+    "province": 25,
+    "diagnostics": ["E10", "I10"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 48.0}, {"year": 2011, "atc": "A01AB09", "dosis": 49.0}, {"year": 2012, "atc": "A01AB09", "dosis": 51.0}, {"year": 2013, "atc": "A01AB09", "dosis": 50.0}, {"year": 2014, "atc": "A01AB09", "dosis": 52.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C198", "data_inc_pobl": {"$date": "2017-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000041",
+    "gender": "female",
+    "age": 58,
+    "bmi": 23.2,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [{"year": 2012, "atc": "A01AB09", "dosis": 25.0}, {"year": 2013, "atc": "A01AB09", "dosis": 27.0}, {"year": 2014, "atc": "A01AB09", "dosis": 26.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000042",
+    "gender": "male",
+    "age": 63,
+    "bmi": 28.2,
+    "province": 25,
+    "diagnostics": ["F10", "E14"],
+    "expositions": [{"year": 2008, "atc": "A01AB09", "dosis": 38.0}, {"year": 2009, "atc": "A01AB09", "dosis": 40.0}, {"year": 2010, "atc": "A01AB09", "dosis": 41.0}, {"year": 2011, "atc": "A01AB09", "dosis": 39.0}, {"year": 2012, "atc": "A01AB09", "dosis": 42.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C183", "data_inc_pobl": {"$date": "2014-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000043",
+    "gender": "female",
+    "age": 74,
+    "bmi": 30.9,
+    "province": 25,
+    "diagnostics": ["Z72"],
+    "expositions": [{"year": 2011, "atc": "B01AC06", "dosis": 79.0}, {"year": 2012, "atc": "B01AC06", "dosis": 81.0}, {"year": 2013, "atc": "B01AC06", "dosis": 82.0}, {"year": 2014, "atc": "A01AB09", "dosis": 30.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000044",
+    "gender": "male",
+    "age": 67,
+    "bmi": 24.9,
+    "province": 25,
+    "diagnostics": ["F12", "I10"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 35.0}, {"year": 2011, "atc": "A01AB09", "dosis": 36.0}, {"year": 2012, "atc": "A01AB09", "dosis": 38.0}, {"year": 2013, "atc": "A01AB09", "dosis": 37.0}, {"year": 2014, "atc": "A01AB09", "dosis": 39.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000045",
+    "gender": "female",
+    "age": 80,
+    "bmi": 28.5,
+    "province": 25,
+    "diagnostics": ["E10", "I10"],
+    "expositions": [{"year": 2011, "atc": "A01AB09", "dosis": 44.0}, {"year": 2012, "atc": "A01AB09", "dosis": 46.0}, {"year": 2013, "atc": "A01AB09", "dosis": 47.0}, {"year": 2014, "atc": "A01AB09", "dosis": 45.0}, {"year": 2015, "atc": "A01AB09", "dosis": 48.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C192", "data_inc_pobl": {"$date": "2016-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000046",
+    "gender": "male",
+    "age": 60,
+    "bmi": 25.7,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [{"year": 2014, "atc": "A01AB09", "dosis": 28.0}, {"year": 2015, "atc": "A01AB09", "dosis": 30.0}, {"year": 2016, "atc": "A01AB09", "dosis": 29.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000047",
+    "gender": "female",
+    "age": 72,
+    "bmi": 32.0,
+    "province": 25,
+    "diagnostics": ["F10", "Z72"],
+    "expositions": [{"year": 2009, "atc": "A01AB09", "dosis": 40.0}, {"year": 2010, "atc": "A01AB09", "dosis": 41.0}, {"year": 2011, "atc": "A01AB09", "dosis": 43.0}, {"year": 2012, "atc": "A01AB09", "dosis": 42.0}, {"year": 2013, "atc": "A01AB09", "dosis": 44.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C187", "data_inc_pobl": {"$date": "2015-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000048",
+    "gender": "male",
+    "age": 76,
+    "bmi": 29.0,
+    "province": 25,
+    "diagnostics": ["E14"],
+    "expositions": [{"year": 2011, "atc": "C09AA05", "dosis": 18.0}, {"year": 2012, "atc": "C09AA05", "dosis": 19.0}, {"year": 2013, "atc": "A01AB09", "dosis": 34.0}, {"year": 2014, "atc": "A01AB09", "dosis": 35.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000049",
+    "gender": "female",
+    "age": 69,
+    "bmi": 25.3,
+    "province": 25,
+    "diagnostics": ["F12"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 32.0}, {"year": 2011, "atc": "A01AB09", "dosis": 33.0}, {"year": 2012, "atc": "A01AB09", "dosis": 35.0}, {"year": 2013, "atc": "A01AB09", "dosis": 34.0}, {"year": 2014, "atc": "A01AB09", "dosis": 36.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000050",
+    "gender": "male",
+    "age": 87,
+    "bmi": 27.6,
+    "province": 25,
+    "diagnostics": ["E10", "I10"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 49.0}, {"year": 2011, "atc": "A01AB09", "dosis": 50.0}, {"year": 2012, "atc": "A01AB09", "dosis": 52.0}, {"year": 2013, "atc": "A01AB09", "dosis": 51.0}, {"year": 2014, "atc": "A01AB09", "dosis": 53.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C196", "data_inc_pobl": {"$date": "2018-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000051",
+    "gender": "female",
+    "age": 59,
+    "bmi": 23.5,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [{"year": 2012, "atc": "A01AB09", "dosis": 26.0}, {"year": 2013, "atc": "A01AB09", "dosis": 28.0}, {"year": 2014, "atc": "A01AB09", "dosis": 27.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000052",
+    "gender": "male",
+    "age": 64,
+    "bmi": 28.0,
+    "province": 25,
+    "diagnostics": ["F10", "E14"],
+    "expositions": [{"year": 2008, "atc": "A01AB09", "dosis": 39.0}, {"year": 2009, "atc": "A01AB09", "dosis": 41.0}, {"year": 2010, "atc": "A01AB09", "dosis": 42.0}, {"year": 2011, "atc": "A01AB09", "dosis": 40.0}, {"year": 2012, "atc": "A01AB09", "dosis": 43.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C180", "data_inc_pobl": {"$date": "2014-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000053",
+    "gender": "female",
+    "age": 75,
+    "bmi": 30.7,
+    "province": 25,
+    "diagnostics": ["Z72"],
+    "expositions": [{"year": 2011, "atc": "B01AC06", "dosis": 80.0}, {"year": 2012, "atc": "B01AC06", "dosis": 82.0}, {"year": 2013, "atc": "B01AC06", "dosis": 83.0}, {"year": 2014, "atc": "A01AB09", "dosis": 31.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000054",
+    "gender": "male",
+    "age": 68,
+    "bmi": 24.7,
+    "province": 25,
+    "diagnostics": ["F12", "I10"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 36.0}, {"year": 2011, "atc": "A01AB09", "dosis": 37.0}, {"year": 2012, "atc": "A01AB09", "dosis": 39.0}, {"year": 2013, "atc": "A01AB09", "dosis": 38.0}, {"year": 2014, "atc": "A01AB09", "dosis": 40.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000055",
+    "gender": "female",
+    "age": 81,
+    "bmi": 28.7,
+    "province": 25,
+    "diagnostics": ["E10", "I10"],
+    "expositions": [{"year": 2011, "atc": "A01AB09", "dosis": 45.0}, {"year": 2012, "atc": "A01AB09", "dosis": 47.0}, {"year": 2013, "atc": "A01AB09", "dosis": 48.0}, {"year": 2014, "atc": "A01AB09", "dosis": 46.0}, {"year": 2015, "atc": "A01AB09", "dosis": 49.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C197", "data_inc_pobl": {"$date": "2017-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000056",
+    "gender": "male",
+    "age": 61,
+    "bmi": 25.9,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [{"year": 2014, "atc": "A01AB09", "dosis": 29.0}, {"year": 2015, "atc": "A01AB09", "dosis": 31.0}, {"year": 2016, "atc": "A01AB09", "dosis": 30.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000057",
+    "gender": "female",
+    "age": 73,
+    "bmi": 32.2,
+    "province": 25,
+    "diagnostics": ["F10", "Z72"],
+    "expositions": [{"year": 2009, "atc": "A01AB09", "dosis": 41.0}, {"year": 2010, "atc": "A01AB09", "dosis": 42.0}, {"year": 2011, "atc": "A01AB09", "dosis": 44.0}, {"year": 2012, "atc": "A01AB09", "dosis": 43.0}, {"year": 2013, "atc": "A01AB09", "dosis": 45.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C181", "data_inc_pobl": {"$date": "2015-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000058",
+    "gender": "male",
+    "age": 77,
+    "bmi": 29.2,
+    "province": 25,
+    "diagnostics": ["E14"],
+    "expositions": [{"year": 2011, "atc": "C09AA05", "dosis": 19.0}, {"year": 2012, "atc": "C09AA05", "dosis": 20.0}, {"year": 2013, "atc": "A01AB09", "dosis": 35.0}, {"year": 2014, "atc": "A01AB09", "dosis": 36.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000059",
+    "gender": "female",
+    "age": 70,
+    "bmi": 25.4,
+    "province": 25,
+    "diagnostics": ["F12"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 33.0}, {"year": 2011, "atc": "A01AB09", "dosis": 34.0}, {"year": 2012, "atc": "A01AB09", "dosis": 36.0}, {"year": 2013, "atc": "A01AB09", "dosis": 35.0}, {"year": 2014, "atc": "A01AB09", "dosis": 37.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000060",
+    "gender": "male",
+    "age": 88,
+    "bmi": 27.8,
+    "province": 25,
+    "diagnostics": ["E10", "I10"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 50.0}, {"year": 2011, "atc": "A01AB09", "dosis": 51.0}, {"year": 2012, "atc": "A01AB09", "dosis": 53.0}, {"year": 2013, "atc": "A01AB09", "dosis": 52.0}, {"year": 2014, "atc": "A01AB09", "dosis": 54.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C199", "data_inc_pobl": {"$date": "2018-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000061",
+    "gender": "female",
+    "age": 60,
+    "bmi": 23.6,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [{"year": 2012, "atc": "A01AB09", "dosis": 27.0}, {"year": 2013, "atc": "A01AB09", "dosis": 29.0}, {"year": 2014, "atc": "A01AB09", "dosis": 28.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000062",
+    "gender": "male",
+    "age": 65,
+    "bmi": 28.3,
+    "province": 25,
+    "diagnostics": ["F10", "E14"],
+    "expositions": [{"year": 2008, "atc": "A01AB09", "dosis": 40.0}, {"year": 2009, "atc": "A01AB09", "dosis": 42.0}, {"year": 2010, "atc": "A01AB09", "dosis": 43.0}, {"year": 2011, "atc": "A01AB09", "dosis": 41.0}, {"year": 2012, "atc": "A01AB09", "dosis": 44.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C182", "data_inc_pobl": {"$date": "2014-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000063",
+    "gender": "female",
+    "age": 76,
+    "bmi": 30.8,
+    "province": 25,
+    "diagnostics": ["Z72"],
+    "expositions": [{"year": 2011, "atc": "B01AC06", "dosis": 81.0}, {"year": 2012, "atc": "B01AC06", "dosis": 83.0}, {"year": 2013, "atc": "B01AC06", "dosis": 84.0}, {"year": 2014, "atc": "A01AB09", "dosis": 32.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000064",
+    "gender": "male",
+    "age": 69,
+    "bmi": 24.8,
+    "province": 25,
+    "diagnostics": ["F12", "I10"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 37.0}, {"year": 2011, "atc": "A01AB09", "dosis": 38.0}, {"year": 2012, "atc": "A01AB09", "dosis": 40.0}, {"year": 2013, "atc": "A01AB09", "dosis": 39.0}, {"year": 2014, "atc": "A01AB09", "dosis": 41.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000065",
+    "gender": "female",
+    "age": 82,
+    "bmi": 28.9,
+    "province": 25,
+    "diagnostics": ["E10", "I10"],
+    "expositions": [{"year": 2011, "atc": "A01AB09", "dosis": 46.0}, {"year": 2012, "atc": "A01AB09", "dosis": 48.0}, {"year": 2013, "atc": "A01AB09", "dosis": 49.0}, {"year": 2014, "atc": "A01AB09", "dosis": 47.0}, {"year": 2015, "atc": "A01AB09", "dosis": 50.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C190", "data_inc_pobl": {"$date": "2017-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000066",
+    "gender": "male",
+    "age": 62,
+    "bmi": 26.1,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [{"year": 2014, "atc": "A01AB09", "dosis": 30.0}, {"year": 2015, "atc": "A01AB09", "dosis": 32.0}, {"year": 2016, "atc": "A01AB09", "dosis": 31.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000067",
+    "gender": "female",
+    "age": 74,
+    "bmi": 32.3,
+    "province": 25,
+    "diagnostics": ["F10", "Z72"],
+    "expositions": [{"year": 2009, "atc": "A01AB09", "dosis": 42.0}, {"year": 2010, "atc": "A01AB09", "dosis": 43.0}, {"year": 2011, "atc": "A01AB09", "dosis": 45.0}, {"year": 2012, "atc": "A01AB09", "dosis": 44.0}, {"year": 2013, "atc": "A01AB09", "dosis": 46.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C184", "data_inc_pobl": {"$date": "2015-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000068",
+    "gender": "male",
+    "age": 78,
+    "bmi": 29.3,
+    "province": 25,
+    "diagnostics": ["E14"],
+    "expositions": [{"year": 2011, "atc": "C09AA05", "dosis": 20.0}, {"year": 2012, "atc": "C09AA05", "dosis": 21.0}, {"year": 2013, "atc": "A01AB09", "dosis": 36.0}, {"year": 2014, "atc": "A01AB09", "dosis": 37.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000069",
+    "gender": "female",
+    "age": 71,
+    "bmi": 25.5,
+    "province": 25,
+    "diagnostics": ["F12"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 34.0}, {"year": 2011, "atc": "A01AB09", "dosis": 35.0}, {"year": 2012, "atc": "A01AB09", "dosis": 37.0}, {"year": 2013, "atc": "A01AB09", "dosis": 36.0}, {"year": 2014, "atc": "A01AB09", "dosis": 38.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000070",
+    "gender": "male",
+    "age": 89,
+    "bmi": 28.0,
+    "province": 25,
+    "diagnostics": ["E10", "I10"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 51.0}, {"year": 2011, "atc": "A01AB09", "dosis": 52.0}, {"year": 2012, "atc": "A01AB09", "dosis": 54.0}, {"year": 2013, "atc": "A01AB09", "dosis": 53.0}, {"year": 2014, "atc": "A01AB09", "dosis": 55.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C193", "data_inc_pobl": {"$date": "2018-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000071",
+    "gender": "female",
+    "age": 61,
+    "bmi": 23.7,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [{"year": 2012, "atc": "A01AB09", "dosis": 28.0}, {"year": 2013, "atc": "A01AB09", "dosis": 30.0}, {"year": 2014, "atc": "A01AB09", "dosis": 29.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000072",
+    "gender": "male",
+    "age": 66,
+    "bmi": 28.4,
+    "province": 25,
+    "diagnostics": ["F10", "E14"],
+    "expositions": [{"year": 2008, "atc": "A01AB09", "dosis": 41.0}, {"year": 2009, "atc": "A01AB09", "dosis": 43.0}, {"year": 2010, "atc": "A01AB09", "dosis": 44.0}, {"year": 2011, "atc": "A01AB09", "dosis": 42.0}, {"year": 2012, "atc": "A01AB09", "dosis": 45.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C186", "data_inc_pobl": {"$date": "2014-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000073",
+    "gender": "female",
+    "age": 77,
+    "bmi": 30.9,
+    "province": 25,
+    "diagnostics": ["Z72"],
+    "expositions": [{"year": 2011, "atc": "B01AC06", "dosis": 82.0}, {"year": 2012, "atc": "B01AC06", "dosis": 84.0}, {"year": 2013, "atc": "B01AC06", "dosis": 85.0}, {"year": 2014, "atc": "A01AB09", "dosis": 33.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000074",
+    "gender": "male",
+    "age": 70,
+    "bmi": 24.9,
+    "province": 25,
+    "diagnostics": ["F12", "I10"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 38.0}, {"year": 2011, "atc": "A01AB09", "dosis": 39.0}, {"year": 2012, "atc": "A01AB09", "dosis": 41.0}, {"year": 2013, "atc": "A01AB09", "dosis": 40.0}, {"year": 2014, "atc": "A01AB09", "dosis": 42.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000075",
+    "gender": "female",
+    "age": 83,
+    "bmi": 29.0,
+    "province": 25,
+    "diagnostics": ["E10", "I10"],
+    "expositions": [{"year": 2011, "atc": "A01AB09", "dosis": 47.0}, {"year": 2012, "atc": "A01AB09", "dosis": 49.0}, {"year": 2013, "atc": "A01AB09", "dosis": 50.0}, {"year": 2014, "atc": "A01AB09", "dosis": 48.0}, {"year": 2015, "atc": "A01AB09", "dosis": 51.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C194", "data_inc_pobl": {"$date": "2017-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000076",
+    "gender": "male",
+    "age": 63,
+    "bmi": 26.2,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [{"year": 2014, "atc": "A01AB09", "dosis": 31.0}, {"year": 2015, "atc": "A01AB09", "dosis": 33.0}, {"year": 2016, "atc": "A01AB09", "dosis": 32.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000077",
+    "gender": "female",
+    "age": 75,
+    "bmi": 32.4,
+    "province": 25,
+    "diagnostics": ["F10", "Z72"],
+    "expositions": [{"year": 2009, "atc": "A01AB09", "dosis": 43.0}, {"year": 2010, "atc": "A01AB09", "dosis": 44.0}, {"year": 2011, "atc": "A01AB09", "dosis": 46.0}, {"year": 2012, "atc": "A01AB09", "dosis": 45.0}, {"year": 2013, "atc": "A01AB09", "dosis": 47.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C188", "data_inc_pobl": {"$date": "2015-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000078",
+    "gender": "male",
+    "age": 79,
+    "bmi": 29.4,
+    "province": 25,
+    "diagnostics": ["E14"],
+    "expositions": [{"year": 2011, "atc": "C09AA05", "dosis": 21.0}, {"year": 2012, "atc": "C09AA05", "dosis": 22.0}, {"year": 2013, "atc": "A01AB09", "dosis": 37.0}, {"year": 2014, "atc": "A01AB09", "dosis": 38.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000079",
+    "gender": "female",
+    "age": 72,
+    "bmi": 25.6,
+    "province": 25,
+    "diagnostics": ["F12"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 35.0}, {"year": 2011, "atc": "A01AB09", "dosis": 36.0}, {"year": 2012, "atc": "A01AB09", "dosis": 38.0}, {"year": 2013, "atc": "A01AB09", "dosis": 37.0}, {"year": 2014, "atc": "A01AB09", "dosis": 39.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000080",
+    "gender": "male",
+    "age": 90,
+    "bmi": 28.1,
+    "province": 25,
+    "diagnostics": ["E10", "I10"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 52.0}, {"year": 2011, "atc": "A01AB09", "dosis": 53.0}, {"year": 2012, "atc": "A01AB09", "dosis": 55.0}, {"year": 2013, "atc": "A01AB09", "dosis": 54.0}, {"year": 2014, "atc": "A01AB09", "dosis": 56.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C195", "data_inc_pobl": {"$date": "2018-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000081",
+    "gender": "female",
+    "age": 62,
+    "bmi": 23.8,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [{"year": 2012, "atc": "A01AB09", "dosis": 29.0}, {"year": 2013, "atc": "A01AB09", "dosis": 31.0}, {"year": 2014, "atc": "A01AB09", "dosis": 30.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000082",
+    "gender": "male",
+    "age": 67,
+    "bmi": 28.5,
+    "province": 25,
+    "diagnostics": ["F10", "E14"],
+    "expositions": [{"year": 2008, "atc": "A01AB09", "dosis": 42.0}, {"year": 2009, "atc": "A01AB09", "dosis": 44.0}, {"year": 2010, "atc": "A01AB09", "dosis": 45.0}, {"year": 2011, "atc": "A01AB09", "dosis": 43.0}, {"year": 2012, "atc": "A01AB09", "dosis": 46.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C189", "data_inc_pobl": {"$date": "2014-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000083",
+    "gender": "female",
+    "age": 78,
+    "bmi": 31.0,
+    "province": 25,
+    "diagnostics": ["Z72"],
+    "expositions": [{"year": 2011, "atc": "B01AC06", "dosis": 83.0}, {"year": 2012, "atc": "B01AC06", "dosis": 85.0}, {"year": 2013, "atc": "B01AC06", "dosis": 86.0}, {"year": 2014, "atc": "A01AB09", "dosis": 34.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000084",
+    "gender": "male",
+    "age": 71,
+    "bmi": 25.0,
+    "province": 25,
+    "diagnostics": ["F12", "I10"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 39.0}, {"year": 2011, "atc": "A01AB09", "dosis": 40.0}, {"year": 2012, "atc": "A01AB09", "dosis": 42.0}, {"year": 2013, "atc": "A01AB09", "dosis": 41.0}, {"year": 2014, "atc": "A01AB09", "dosis": 43.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000085",
+    "gender": "female",
+    "age": 84,
+    "bmi": 29.1,
+    "province": 25,
+    "diagnostics": ["E10", "I10"],
+    "expositions": [{"year": 2011, "atc": "A01AB09", "dosis": 48.0}, {"year": 2012, "atc": "A01AB09", "dosis": 50.0}, {"year": 2013, "atc": "A01AB09", "dosis": 51.0}, {"year": 2014, "atc": "A01AB09", "dosis": 49.0}, {"year": 2015, "atc": "A01AB09", "dosis": 52.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C198", "data_inc_pobl": {"$date": "2017-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000086",
+    "gender": "male",
+    "age": 66,
+    "bmi": 27.2,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [{"year": 2011, "atc": "A01AB09", "dosis": 34.0}, {"year": 2012, "atc": "A01AB09", "dosis": 36.0}, {"year": 2013, "atc": "A01AB09", "dosis": 38.0}, {"year": 2014, "atc": "A01AB09", "dosis": 37.0}, {"year": 2015, "atc": "A01AB09", "dosis": 39.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000087",
+    "gender": "female",
+    "age": 74,
+    "bmi": 30.8,
+    "province": 25,
+    "diagnostics": ["F10", "E14"],
+    "expositions": [{"year": 2009, "atc": "A01AB09", "dosis": 44.0}, {"year": 2010, "atc": "A01AB09", "dosis": 45.0}, {"year": 2011, "atc": "A01AB09", "dosis": 47.0}, {"year": 2012, "atc": "A01AB09", "dosis": 46.0}, {"year": 2013, "atc": "A01AB09", "dosis": 48.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C183", "data_inc_pobl": {"$date": "2015-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000088",
+    "gender": "male",
+    "age": 61,
+    "bmi": 24.7,
+    "province": 25,
+    "diagnostics": ["Z72"],
+    "expositions": [{"year": 2014, "atc": "A01AB09", "dosis": 22.0}, {"year": 2015, "atc": "A01AB09", "dosis": 24.0}, {"year": 2016, "atc": "A01AB09", "dosis": 23.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000089",
+    "gender": "female",
+    "age": 80,
+    "bmi": 28.9,
+    "province": 25,
+    "diagnostics": ["E10", "I10"],
+    "expositions": [{"year": 2010, "atc": "B01AC06", "dosis": 78.0}, {"year": 2011, "atc": "B01AC06", "dosis": 81.0}, {"year": 2012, "atc": "B01AC06", "dosis": 84.0}, {"year": 2013, "atc": "A01AB09", "dosis": 40.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C193", "data_inc_pobl": {"$date": "2016-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000090",
+    "gender": "male",
+    "age": 69,
+    "bmi": 26.5,
+    "province": 25,
+    "diagnostics": ["F12"],
+    "expositions": [{"year": 2011, "atc": "A01AB09", "dosis": 33.0}, {"year": 2012, "atc": "A01AB09", "dosis": 35.0}, {"year": 2013, "atc": "A01AB09", "dosis": 34.0}, {"year": 2014, "atc": "A01AB09", "dosis": 36.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000091",
+    "gender": "female",
+    "age": 77,
+    "bmi": 31.6,
+    "province": 25,
+    "diagnostics": ["F10", "Z72"],
+    "expositions": [{"year": 2008, "atc": "A01AB09", "dosis": 43.0}, {"year": 2009, "atc": "A01AB09", "dosis": 44.0}, {"year": 2010, "atc": "A01AB09", "dosis": 46.0}, {"year": 2011, "atc": "A01AB09", "dosis": 45.0}, {"year": 2012, "atc": "A01AB09", "dosis": 47.0}, {"year": 2013, "atc": "A01AB09", "dosis": 48.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C186", "data_inc_pobl": {"$date": "2014-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000092",
+    "gender": "male",
+    "age": 86,
+    "bmi": 27.9,
+    "province": 25,
+    "diagnostics": ["E14", "I10"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 51.0}, {"year": 2011, "atc": "A01AB09", "dosis": 53.0}, {"year": 2012, "atc": "A01AB09", "dosis": 54.0}, {"year": 2013, "atc": "A01AB09", "dosis": 55.0}, {"year": 2014, "atc": "A01AB09", "dosis": 56.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C197", "data_inc_pobl": {"$date": "2018-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000093",
+    "gender": "female",
+    "age": 58,
+    "bmi": 22.9,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [{"year": 2015, "atc": "A01AB09", "dosis": 28.0}, {"year": 2016, "atc": "A01AB09", "dosis": 30.0}, {"year": 2017, "atc": "A01AB09", "dosis": 31.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000094",
+    "gender": "male",
+    "age": 72,
+    "bmi": 29.7,
+    "province": 25,
+    "diagnostics": ["F10", "E10"],
+    "expositions": [{"year": 2009, "atc": "A01AB09", "dosis": 41.0}, {"year": 2010, "atc": "A01AB09", "dosis": 43.0}, {"year": 2011, "atc": "A01AB09", "dosis": 44.0}, {"year": 2012, "atc": "A01AB09", "dosis": 45.0}, {"year": 2013, "atc": "A01AB09", "dosis": 46.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C181", "data_inc_pobl": {"$date": "2015-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000095",
+    "gender": "female",
+    "age": 65,
+    "bmi": 27.0,
+    "province": 25,
+    "diagnostics": ["F12"],
+    "expositions": [{"year": 2012, "atc": "A01AB09", "dosis": 32.0}, {"year": 2013, "atc": "A01AB09", "dosis": 34.0}, {"year": 2014, "atc": "A01AB09", "dosis": 35.0}, {"year": 2015, "atc": "A01AB09", "dosis": 33.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000096",
+    "gender": "male",
+    "age": 76,
+    "bmi": 30.1,
+    "province": 25,
+    "diagnostics": ["Z72", "I10"],
+    "expositions": [{"year": 2010, "atc": "B01AC06", "dosis": 82.0}, {"year": 2011, "atc": "B01AC06", "dosis": 84.0}, {"year": 2012, "atc": "A01AB09", "dosis": 39.0}, {"year": 2013, "atc": "A01AB09", "dosis": 40.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000097",
+    "gender": "female",
+    "age": 88,
+    "bmi": 28.3,
+    "province": 25,
+    "diagnostics": ["E10", "I10"],
+    "expositions": [{"year": 2011, "atc": "A01AB09", "dosis": 49.0}, {"year": 2012, "atc": "A01AB09", "dosis": 50.0}, {"year": 2013, "atc": "A01AB09", "dosis": 52.0}, {"year": 2014, "atc": "A01AB09", "dosis": 53.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C191", "data_inc_pobl": {"$date": "2017-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000098",
+    "gender": "male",
+    "age": 60,
+    "bmi": 24.4,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [{"year": 2013, "atc": "A01AB09", "dosis": 30.0}, {"year": 2014, "atc": "A01AB09", "dosis": 31.0}, {"year": 2015, "atc": "A01AB09", "dosis": 32.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000099",
+    "gender": "female",
+    "age": 73,
+    "bmi": 29.9,
+    "province": 25,
+    "diagnostics": ["F10", "E14"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 42.0}, {"year": 2011, "atc": "A01AB09", "dosis": 44.0}, {"year": 2012, "atc": "A01AB09", "dosis": 45.0}, {"year": 2013, "atc": "A01AB09", "dosis": 46.0}, {"year": 2014, "atc": "A01AB09", "dosis": 47.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C185", "data_inc_pobl": {"$date": "2016-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000100",
+    "gender": "male",
+    "age": 81,
+    "bmi": 27.6,
+    "province": 25,
+    "diagnostics": ["E14"],
+    "expositions": [{"year": 2011, "atc": "A01AB09", "dosis": 46.0}, {"year": 2012, "atc": "A01AB09", "dosis": 48.0}, {"year": 2013, "atc": "A01AB09", "dosis": 49.0}, {"year": 2014, "atc": "A01AB09", "dosis": 50.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000101",
+    "gender": "female",
+    "age": 69,
+    "bmi": 26.1,
+    "province": 25,
+    "diagnostics": ["Z72", "I10"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 37.0}, {"year": 2011, "atc": "A01AB09", "dosis": 38.0}, {"year": 2012, "atc": "A01AB09", "dosis": 39.0}, {"year": 2013, "atc": "A01AB09", "dosis": 40.0}, {"year": 2014, "atc": "A01AB09", "dosis": 41.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000102",
+    "gender": "male",
+    "age": 75,
+    "bmi": 31.3,
+    "province": 25,
+    "diagnostics": ["F10", "I10"],
+    "expositions": [{"year": 2008, "atc": "A01AB09", "dosis": 45.0}, {"year": 2009, "atc": "A01AB09", "dosis": 46.0}, {"year": 2010, "atc": "A01AB09", "dosis": 47.0}, {"year": 2011, "atc": "A01AB09", "dosis": 48.0}, {"year": 2012, "atc": "A01AB09", "dosis": 49.0}],
+    "cancers": [{"loc3": "C19", "ltum3": "C192", "data_inc_pobl": {"$date": "2014-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000103",
+    "gender": "female",
+    "age": 63,
+    "bmi": 24.2,
+    "province": 25,
+    "diagnostics": ["F12"],
+    "expositions": [{"year": 2014, "atc": "A01AB09", "dosis": 31.0}, {"year": 2015, "atc": "A01AB09", "dosis": 32.0}, {"year": 2016, "atc": "A01AB09", "dosis": 33.0}],
+    "cancers": []
+  },
+  {
+    "_id": "SAMPLE0000000104",
+    "gender": "male",
+    "age": 85,
+    "bmi": 28.8,
+    "province": 25,
+    "diagnostics": ["E10", "E14"],
+    "expositions": [{"year": 2010, "atc": "A01AB09", "dosis": 50.0}, {"year": 2011, "atc": "A01AB09", "dosis": 52.0}, {"year": 2012, "atc": "A01AB09", "dosis": 53.0}, {"year": 2013, "atc": "A01AB09", "dosis": 54.0}, {"year": 2014, "atc": "A01AB09", "dosis": 55.0}],
+    "cancers": [{"loc3": "C18", "ltum3": "C184", "data_inc_pobl": {"$date": "2018-01-01T00:00:00Z"}}]
+  },
+  {
+    "_id": "SAMPLE0000000105",
+    "gender": "female",
+    "age": 70,
+    "bmi": 27.5,
+    "province": 25,
+    "diagnostics": ["I10"],
+    "expositions": [{"year": 2012, "atc": "A01AB09", "dosis": 35.0}, {"year": 2013, "atc": "A01AB09", "dosis": 36.0}, {"year": 2014, "atc": "A01AB09", "dosis": 37.0}, {"year": 2015, "atc": "A01AB09", "dosis": 38.0}],
+    "cancers": []
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "name": "cancer-medicine-publication-release",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "initializeCommand": "docker network inspect cancer-medicine-publication >/dev/null 2>&1 || docker network create cancer-medicine-publication",
+  "runArgs": [
+    "--network=cancer-medicine-publication"
+  ],
+  "features": {
+    "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {
+      "moby": false
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  },
+  "postCreateCommand": "pip install --upgrade pip && pip install -r pipelines/optimized_distributed_python/requirements.txt",
+  "remoteUser": "vscode"
+}

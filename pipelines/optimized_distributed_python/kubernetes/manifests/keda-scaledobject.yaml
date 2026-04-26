@@ -1,0 +1,57 @@
+# KEDA queue-driven autoscaler for the analysis worker Deployment.
+#
+# Prerequisites:
+#   kubectl apply -f https://github.com/kedacore/keda/releases/download/v2.14.0/keda-2.14.0.yaml
+#
+# Behaviour:
+#   - Scales worker pods from 0 → maxReplicaCount based on RabbitMQ queue depth.
+#   - One replica is provisioned for every 5 pending tasks (value: "5").
+#   - Scale-in happens after 60 s of idle queue (cooldownPeriod).
+#   - minReplicaCount: 0 means no idle pods when queue is empty.
+#
+# Apply:
+#   kubectl apply -f kubernetes/manifests/keda-scaledobject.yaml
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: rabbitmq-keda-secret
+type: Opaque
+stringData:
+  # Update this URI to match your RabbitMQ deployment credentials.
+  amqp-uri: "amqp://admin:admin@rabbitmq-statefulset-0.rabbitmq-service:5672/"
+---
+apiVersion: keda.sh/v1alpha1
+kind: TriggerAuthentication
+metadata:
+  name: rabbitmq-trigger-auth
+spec:
+  secretTargetRef:
+  - parameter: host
+    name: rabbitmq-keda-secret
+    key: amqp-uri
+---
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: analysis-worker-scaler
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: analysis-worker
+  # Scale to zero when queue is empty; cap at 20 replicas.
+  minReplicaCount: 0
+  maxReplicaCount: 20
+  # Prevent thrashing: wait 60 s before scaling in after queue drains.
+  cooldownPeriod: 60
+  triggers:
+  - type: rabbitmq
+    metadata:
+      protocol: amqp
+      queueName: tasks
+      mode: QueueLength
+      # One replica per 5 queued tasks — tune to available node capacity.
+      value: "5"
+    authenticationRef:
+      name: rabbitmq-trigger-auth
